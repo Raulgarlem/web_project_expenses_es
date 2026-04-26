@@ -1,6 +1,6 @@
 let budgetValue = 0;
 let totalExpensesValue = 0;
-let balancceColor = "green";
+let balanceColor = "green";
 
 let expenseEntries = [
   ["groceries", 33],
